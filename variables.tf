@@ -48,16 +48,16 @@ variable "eks_managed_node_groups" {
     drain blue, then set enable_blue=false.
   EOT
   type = map(object({
-    create                       = optional(bool, true)
-    ami_type                     = optional(string, "AL2023_x86_64_STANDARD")
-    kubernetes_version           = optional(string, "")
-    instance_types               = optional(list(string), ["t3.medium"])
-    capacity_type                = optional(string, "ON_DEMAND")
-    disk_size                    = optional(number, 20)
-    min_size                     = optional(number, 1)
-    max_size                     = optional(number, 5)
-    desired_size                 = optional(number, 2)
-    labels                       = optional(map(string), {})
+    create             = optional(bool, true)
+    ami_type           = optional(string, "AL2023_x86_64_STANDARD")
+    kubernetes_version = optional(string, "")
+    instance_types     = optional(list(string), ["t3.medium"])
+    capacity_type      = optional(string, "ON_DEMAND")
+    disk_size          = optional(number, 20)
+    min_size           = optional(number, 1)
+    max_size           = optional(number, 5)
+    desired_size       = optional(number, 2)
+    labels             = optional(map(string), {})
     taints = optional(map(object({
       key    = string
       value  = string

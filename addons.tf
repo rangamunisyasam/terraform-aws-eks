@@ -11,8 +11,8 @@ resource "aws_iam_openid_connect_provider" "main" {
 
   tags = merge(
     local.common_tags,
-    { 
-      Name = "${local.resource_name}-oidc" 
+    {
+      Name = "${local.resource_name}-oidc"
     }
   )
 }
